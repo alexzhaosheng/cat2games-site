@@ -29,6 +29,7 @@ const chinese = {
   momentTimingAlt:"蓝色钟表机械谜题中，弹射器连接着小球的行进路线",
   momentColourAlt:"酒红色背景上的弹射器、染色机关与接收目标",
   momentTimingZoom:"放大截图：《分秒之间》的机关接力",momentColourZoom:"放大截图：《分秒之间》的颜色谜题",
+  klockyEducation:"探索 Klocky iPad 版：历史、图纸与亲手搭建（英文） ↗",
   klockyGenre:"02 / 亲手探索钟表机械",klockySubtitle:"一齿一轮，心归平静。",klockyStatus:"计划于 2027 年 3 月在 Steam 推出",
   klockyLead:"慢下来，\n亲手让时间流动。",
   klockyDescription:"台灯下，一张旧图纸，几枚黄铜齿轮。装上擒纵机构与摆轮，听见机器的第一声滴答。跟着手绘装配图一步步搭建，也翻开图册，认识每台机械背后的历史与巧思。",
