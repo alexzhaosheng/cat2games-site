@@ -3,3 +3,6 @@
 @media(max-width:600px){.education-hero{padding-block:40px}.education-hero h1{font-size:43px}.facts{grid-template-columns:1fr;gap:20px}.experience{padding-block:50px}.chapter,.chapter.reverse,.shared-grid,.material-grid{grid-template-columns:1fr}.chapter.reverse>div{order:0}.chapter{margin-top:40px;gap:18px}.chapter h3{font-size:29px}.shared{padding-block:45px}.shared-grid{gap:15px}.materials{padding-block:50px}.launch{padding:25px;width:calc(100% - 40px)}.launch .button{white-space:normal}.header-inner nav{gap:20px}}
 
 .education-trailer{margin-top:30px}.education-trailer iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:5px;background:#173e35}.education-trailer figcaption{font-size:12px;color:var(--muted);margin-top:12px}
+
+.education-hero .education-trailer{margin-top:0}.education-hero{grid-template-columns:.82fr 1.18fr;gap:45px}.education-hero h1{font-size:clamp(40px,4.1vw,60px)}
+@media(max-width:900px){.education-hero{grid-template-columns:1fr;gap:28px}.education-hero .education-trailer{max-width:none;width:100%}}
